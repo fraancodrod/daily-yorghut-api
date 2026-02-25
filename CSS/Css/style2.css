@@ -1,0 +1,52 @@
+/* This i our main css file */
+body{
+    background-color: darksalmon;
+}
+/* Text formating */
+h1{
+   color:black;
+   word-spacing: 10px;
+   letter-spacing: 30px;
+   text-align: center;
+}
+
+
+p{
+    text-align: center;
+    text-transform: lowercase;
+    line-height: 2;
+    text-indent: 20px;
+}
+h2{
+      /* Colors and background */
+    color: white;
+    background-color:rgb(116, 33, 33);
+    /* Width and hight */
+    height: 400px;
+    width: 1000px;
+   
+    /* Padding */
+    padding-right: 50px;
+    padding-left: 100px;
+    padding-top: 30px;
+    padding-bottom: 100px;
+    /* Magrin */
+    margin-right: 50px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+    /* Borders */
+    border-bottom: 10px solid green;
+    border-left: 10px solid darkblue;
+    border-right: 10px solid yellowgreen;
+    border-top: 10px double black;
+}
+/* Styling links */
+a{
+    color: white;
+    background-color: maroon;
+    padding: 10px;
+}
+a:hover{
+background-color: grey;
+}

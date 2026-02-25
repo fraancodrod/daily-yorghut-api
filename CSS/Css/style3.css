@@ -1,0 +1,51 @@
+body{
+    background-image: url(/images/background.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Id selectors */
+#para1{
+    color: blue;
+    background-color: aqua;
+    height: 100px;
+}
+
+#para2{
+    color: brown;
+    background-color: aqua;
+    height: 100px;
+}
+
+#para3{
+    color: yellow;
+    background-color: aqua;
+    height: 100px;
+}
+/*The class selectors  */
+.para4{
+    color: white;
+    background-color: darkorchid;
+    height: 100px;
+}
+.fruits{
+    background-color: green;
+    padding: 10px;
+    color: white;
+}
+#org{
+   background-color: orange;
+}
+#lmn, #apl{
+        background-color: blue;
+}
+
+#d1{
+    color: blue;
+    background-color: darkorchid;
+    height: 100px
+}
+#d2{
+    color: yellow;
+    background-color: brown;
+    height: 100px;
+}

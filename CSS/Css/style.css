@@ -1,0 +1,54 @@
+/*This is our main css file*/
+body{
+    background-color: rgb(14, 177, 190);
+}
+/*Text formatting*/
+h1{
+   background-color: coral;
+   color: white;
+   word-spacing: 10px;
+   letter-spacing: 20px;
+}
+
+p{
+    text-align: center;
+    text-transform: lowercase;
+    text-decoration: overline;
+    line-height: 2;
+    text-indent: 20px;
+}
+/* Box model */
+h2{
+    /* Colors and background */
+    color: white;
+    background-color: rgb(228, 94, 78);
+    /* Width and hight */
+    height: 400px;
+    width: 1000px;
+   
+    /* Padding */
+    padding-right: 50px;
+    padding-left: 100px;
+    padding-top: 30px;
+    padding-bottom: 100px;
+    /* Magrin */
+    margin-right: 50px;
+    margin-left: 100px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+    /* Borders */
+    border-bottom: 10px groove black;
+    border-left: 10px solid green;
+    border-right: 10px dotted red;
+    border-top: 10px double yellow;
+}
+/* Styling links */
+a{
+color: beige;
+background-color: black;
+padding: 10px;
+}
+
+a:hover{
+    background-color: grey;
+}

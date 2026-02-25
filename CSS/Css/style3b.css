@@ -1,0 +1,26 @@
+#shield{
+    margin-left: 200px;
+    margin-bottom:-500px;
+
+}
+#black{
+    background-color: black;
+    height: 100px;
+    width: 600px;
+}
+.white{
+    background-color: white;
+    height: 20px;
+    width: 600px;
+}
+#red{
+    background-color: red;
+    height: 100px;
+    width: 600px;
+}
+
+#green{
+    background-color: green;
+    height: 100px;
+    width: 600px;
+}
